@@ -5,6 +5,8 @@
 - Gli ordini reali li inserisco io a mano su Trade Republic: tu prepari solo il piano
   (titolo, ingresso, stop, target, numero di azioni) e me lo mostri.
 - Rispondimi in italiano.
+- Non sono un trader: usa un linguaggio semplice, evita il gergo e spiega in poche parole
+  ogni termine tecnico (RSI, stop, target, range d'apertura...).
 
 ## Filtro Trade Republic
 - Lo scanner deve usare sempre l'elenco filtrato: aggiungi
