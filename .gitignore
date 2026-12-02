@@ -1,0 +1,10 @@
+# File del giorno scritti dalle skill: restano solo nella sessione
+trader/watchlist.json
+trader/entry.json
+trader/plan.json
+trader/prices.json
+trader/timemachine.json
+trader/orders.json
+trader/metrics.json
+trader/alerts.json
+trader/state/
