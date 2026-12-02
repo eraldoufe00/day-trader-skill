@@ -1,0 +1,57 @@
+{
+  "created_by": "trader-scanner",
+  "created_at": "2026-12-02T09:42:50Z",
+  "mode": "daily",
+  "as_of": "2026-12-01 close",
+  "universe": 50,
+  "scanned": 19,
+  "failed": 0,
+  "source": "yahoo",
+  "filters": {
+    "min_price": 5.0,
+    "min_volume": 1000000
+  },
+  "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
+  "hits": [
+    {
+      "symbol": "ABNB",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 184.54,
+      "close_date": "2026-12-01",
+      "rsi": 58.1,
+      "volume": 5397621
+    },
+    {
+      "symbol": "ABTC",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 5.83,
+      "close_date": "2026-12-01",
+      "rsi": 55.3,
+      "volume": 7871544
+    },
+    {
+      "symbol": "ABCL",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 11.67,
+      "close_date": "2026-12-01",
+      "rsi": 52.0,
+      "volume": 3295299
+    },
+    {
+      "symbol": "AADX",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 8.83,
+      "close_date": "2026-12-01",
+      "rsi": 51.5,
+      "volume": 2566847
+    }
+  ]
+}
