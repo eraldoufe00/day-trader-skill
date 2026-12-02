@@ -8,3 +8,6 @@ trader/orders.json
 trader/metrics.json
 trader/alerts.json
 trader/state/
+
+# Le tue posizioni: dati personali, non sul repository pubblico
+trader/portfolio.json
