@@ -21,3 +21,12 @@
 - I livelli della skill sono in dollari sui prezzi USA; su Trade Republic il titolo è in euro:
   indicami anche i livelli convertiti al cambio del momento, avvisandomi che sono approssimativi.
 - Considera 1 € di commissione per ordine (2 € tra entrata e uscita).
+
+## Prova simulata (100 €, nessun soldo vero)
+- `sim.py` applica ogni giorno la stessa regola fissa (descritta in cima al file) e registra
+  tutto in `trader/sim/state.json` e `trader/sim/log.csv`: questi file vanno sempre committati
+  e pubblicati su `main`, altrimenti la prova si perde tra una sessione e l'altra.
+- Giorni di Borsa, verso le 10:25 a New York: `scan.py orb --universe trader/universe-tr.txt`,
+  poi `python3 sim.py open`. Verso le 16:05 a New York: `python3 sim.py close` e `python3 sim.py status`.
+- Riferisci all'utente in parole semplici, con importi in euro. È una simulazione: mai dirgli
+  di ripetere l'operazione con soldi veri.
