@@ -1,16 +1,5 @@
 {
-  "cash_eur": 100.0,
-  "open": {
-    "data": "2026-12-03",
-    "titolo": "IONQ",
-    "azioni": 3,
-    "ingresso": 34.09,
-    "stop": 31.42,
-    "target": 39.44,
-    "ora": "2026-12-03T11:47-05:00",
-    "cambio": 1.0818,
-    "perdita_max_eur": 9.42,
-    "guadagno_target_eur": 12.83
-  },
+  "cash_eur": 99.5,
+  "open": null,
   "last_day": "2026-12-03"
 }
