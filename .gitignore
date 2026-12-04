@@ -11,3 +11,6 @@ trader/state/
 
 # Le tue posizioni: dati personali, non sul repository pubblico
 trader/portfolio.json
+
+# Cache di Python
+__pycache__/
