@@ -30,5 +30,9 @@
   e pubblicati su `main`, altrimenti la prova si perde tra una sessione e l'altra.
 - Giorni di Borsa, verso le 10:25 a New York: `scan.py orb --universe trader/universe-tr.txt`,
   poi `python3 sim.py open`. Verso le 16:05 a New York: `python3 sim.py close` e `python3 sim.py status`.
+- Impara da ogni operazione: dopo ogni `sim.py close` aggiungi una riga a `trader/sim/lezioni.md`
+  (cosa è successo, quanto si è avvicinato a target e stop, da `trader/sim/dettagli.jsonl`) e aggiorna
+  le ipotesi. Ogni 10 operazioni (o quando te lo chiedo) analizza tutto e proponimi modifiche alla
+  regola con i numeri; non cambiarla mai senza il mio ok, e annota ogni cambio in `lezioni.md`.
 - Riferisci all'utente in parole semplici, con importi in euro. È una simulazione: mai dirgli
   di ripetere l'operazione con soldi veri.

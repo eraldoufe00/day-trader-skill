@@ -45,6 +45,7 @@ FEE = 1.0
 MAX_LOSS_EUR = 10.0
 STATE = "trader/sim/state.json"
 LOG = "trader/sim/log.csv"
+DETAILS = "trader/sim/dettagli.jsonl"
 WATCH = "trader/watchlist.json"
 NEWS = ".claude/skills/trader-news/news.py"
 BAD_TAGS = {"earnings", "legal", "risk", "halt"}
@@ -195,6 +196,7 @@ def cmd_close():
     day = entry_t.date()
     flat = dt.datetime.combine(day, dt.time(15, 50), NY)
     exit_px, why, last = None, None, None
+    top = bottom = None  # highest and lowest price while the trade was open
     for i, ts in enumerate(res["timestamp"]):
         b = dt.datetime.fromtimestamp(ts, NY)
         if b.date() != day or b < entry_t.replace(second=0) or b > flat:
@@ -203,6 +205,8 @@ def cmd_close():
         if None in (o, hi, lo, c):
             continue
         last = (b, c)
+        top = max(top or hi, hi)
+        bottom = min(bottom or lo, lo)
         if o <= t["stop"]:
             exit_px, why = o, "aperto sotto lo stop"
         elif lo <= t["stop"]:
@@ -231,6 +235,14 @@ def cmd_close():
     save(st)
     log([t["data"], t["titolo"], t["azioni"], t["ingresso"], t["stop"], t["target"],
          round(exit_px, 2), why, round(pnl, 2), st["cash_eur"]])
+    # details to learn from later: how close it got to the target and to the stop
+    risk = t["ingresso"] - t["stop"]
+    detail = dict(t, uscita=round(exit_px, 2), motivo=why, risultato_eur=round(pnl, 2),
+                  massimo=top, minimo=bottom,
+                  verso_target_pct=top and round(100 * (top - t["ingresso"]) / (t["target"] - t["ingresso"])),
+                  verso_stop_pct=bottom and round(100 * (t["ingresso"] - bottom) / risk))
+    with open(DETAILS, "a") as fh:
+        fh.write(json.dumps(detail, ensure_ascii=False) + "\n")
     print(json.dumps({"titolo": t["titolo"], "uscita": round(exit_px, 2), "motivo": why,
                       "risultato_eur": round(pnl, 2), "capitale_eur": st["cash_eur"]}, indent=2, ensure_ascii=False))
     return 0
