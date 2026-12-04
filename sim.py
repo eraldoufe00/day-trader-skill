@@ -10,7 +10,9 @@ tra le azioni trovate dallo scan del range d'apertura (scan.py orb):
   3. il prezzo di adesso deve essere sopra lo stop
      (stop = meta' del range dei primi 15 minuti, target = 2 volte il rischio)
   4. perdita massima allo stop, commissioni comprese, entro MAX_LOSS_EUR
-  5. niente titoli con notizie delle ultime 24 ore su conti/risultati,
+  5. il guadagno possibile al target, commissioni comprese, deve essere almeno
+     pari alla perdita possibile allo stop (altrimenti le commissioni mangiano tutto)
+  6. niente titoli con notizie delle ultime 24 ore su conti/risultati,
      cause legali, rischi (bancarotta, hack...) o sospensioni
 
 Uscita, controllata sulle barre da 5 minuti di Yahoo dopo l'ingresso:
@@ -156,6 +158,10 @@ def cmd_open():
             loss = shares * risk / rate + 2 * FEE
         if loss > MAX_LOSS_EUR:
             skipped.append("%s: perdita allo stop troppo alta" % sym)
+            continue
+        gain = shares * 2 * risk / rate - 2 * FEE
+        if gain < loss:
+            skipped.append("%s: guadagno al target (%.2f EUR) sotto la perdita allo stop (%.2f EUR)" % (sym, gain, loss))
             continue
         why = bad_news(sym)
         if why:

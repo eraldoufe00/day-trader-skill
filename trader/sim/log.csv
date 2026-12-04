@@ -1,2 +1,3 @@
 data,titolo,azioni,ingresso_usd,stop_usd,target_usd,uscita_usd,motivo,risultato_eur,capitale_eur
 2026-12-03,IONQ,3,34.09,31.42,39.44,34.63,chiusura a fine giornata (15:55),-0.5,99.5
+2026-12-04,-,0,,,,,nessuna azione rispetta la regola,0,99.5
