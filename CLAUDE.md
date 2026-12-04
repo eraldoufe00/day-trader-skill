@@ -22,7 +22,9 @@
   indicami anche i livelli convertiti al cambio del momento, avvisandomi che sono approssimativi.
 - Considera 1 € di commissione per ordine (2 € tra entrata e uscita).
 
-## Prova simulata (100 €, nessun soldo vero)
+## Prova simulata (1.000 € finti, nessun soldo vero; perdita massima 20 € a operazione)
+- Dal 4/12/2026. La prima prova con 100 € è archiviata in `trader/sim/*-prova-100.*`:
+  con 100 € le commissioni (2 € a operazione) rendevano impossibile ogni guadagno.
 - `sim.py` applica ogni giorno la stessa regola fissa (descritta in cima al file) e registra
   tutto in `trader/sim/state.json` e `trader/sim/log.csv`: questi file vanno sempre committati
   e pubblicati su `main`, altrimenti la prova si perde tra una sessione e l'altra.

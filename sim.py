@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-sim.py - prova simulata con 100 EUR, nessun soldo vero.
+sim.py - prova simulata con 1000 EUR, nessun soldo vero.
 
 Una regola fissa, sempre la stessa, sceglie al massimo un'operazione al giorno
 tra le azioni trovate dallo scan del range d'apertura (scan.py orb):
@@ -40,9 +40,9 @@ import urllib.request
 from zoneinfo import ZoneInfo
 
 NY = ZoneInfo("America/New_York")
-START_CASH = 100.0
+START_CASH = 1000.0
 FEE = 1.0
-MAX_LOSS_EUR = 10.0
+MAX_LOSS_EUR = 20.0
 STATE = "trader/sim/state.json"
 LOG = "trader/sim/log.csv"
 WATCH = "trader/watchlist.json"

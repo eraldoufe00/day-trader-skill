@@ -1,5 +1,16 @@
 {
-  "cash_eur": 99.5,
-  "open": null,
+  "cash_eur": 1000.0,
+  "open": {
+    "data": "2026-12-04",
+    "titolo": "JNJ",
+    "azioni": 3,
+    "ingresso": 270.33,
+    "stop": 267.95,
+    "target": 275.09,
+    "ora": "2026-12-04T10:34-05:00",
+    "cambio": 1.0833,
+    "perdita_max_eur": 8.59,
+    "guadagno_target_eur": 11.18
+  },
   "last_day": "2026-12-04"
 }
