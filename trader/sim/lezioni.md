@@ -25,10 +25,13 @@ Come funziona:
 ## Fase "prova-500" (500 € finti, dal 2026-12-04)
 - 2026-12-04 ZTS: chiusa a fine giornata, −5,10 €. È scesa fino all'85 % della strada verso lo stop,
   ma è salita solo fino al 33 % di quella verso il target.
+- 2026-12-07 SPCX (SpaceX): stop toccato, −7,08 €. Prima è salita fino al 35 % della strada verso il target,
+  poi è scesa fino allo stop. Prima operazione chiusa allo stop.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
-- Le prime due operazioni sono finite entrambe a fine giornata, senza toccare né stop né target.
-  Se succede spesso, il target a 2 volte il rischio potrebbe essere troppo lontano per una sola
-  giornata.
+- Su 3 operazioni (IONQ, ZTS, SPCX) nessuna ha raggiunto il target: il massimo è stato il 20 %, il 33 % e il 35 %
+  della strada. Due sono finite a fine giornata, una allo stop. Se continua così, il target a 2 volte
+  il rischio potrebbe essere troppo lontano per una sola giornata. Da rivalutare alla 10ª operazione.
 - Il filtro sulle notizie scarta anche articoli innocui: per esempio ha segnato come "legale" un articolo
-  sui dividendi di Coca-Cola. Contare quanti titoli scarta così e se ne vale la pena.
+  sui dividendi di Coca-Cola, e il 7/12 ha scartato NVDA e ANT per articoli su previsioni di mercato.
+  Contare quanti titoli scarta così e se ne vale la pena.
