@@ -27,11 +27,16 @@ Come funziona:
   ma è salita solo fino al 33 % di quella verso il target.
 - 2026-12-07 SPCX (SpaceX): stop toccato, −7,08 €. Prima è salita fino al 35 % della strada verso il target,
   poi è scesa fino allo stop. Prima operazione chiusa allo stop.
+- 2026-12-08 SPCX (SpaceX, di nuovo): target raggiunto, +8,23 €. Prima è scesa fino al 32 % della strada
+  verso lo stop, poi è salita oltre il target (fino al 124 % della strada). Prima operazione in guadagno.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
-- Su 3 operazioni (IONQ, ZTS, SPCX) nessuna ha raggiunto il target: il massimo è stato il 20 %, il 33 % e il 35 %
-  della strada. Due sono finite a fine giornata, una allo stop. Se continua così, il target a 2 volte
-  il rischio potrebbe essere troppo lontano per una sola giornata. Da rivalutare alla 10ª operazione.
+- Su 4 operazioni (IONQ, ZTS, SPCX, SPCX) il target è stato raggiunto una volta (8/12). Nelle altre tre la strada
+  fatta verso il target è stata il 20 %, il 33 % e il 35 %. Due sono finite a fine giornata, una allo stop.
+  L'ipotesi "target a 2 volte il rischio troppo lontano" resta aperta: ancora troppo pochi casi.
+  Da rivalutare alla 10ª operazione.
+- Con un target a 2 volte il rischio basta vincere poco più di una volta su tre per non perdere
+  (commissioni a parte). Finora: 1 su 4.
 - Il filtro sulle notizie scarta anche articoli innocui: per esempio ha segnato come "legale" un articolo
   sui dividendi di Coca-Cola, e il 7/12 ha scartato NVDA e ANT per articoli su previsioni di mercato.
   Contare quanti titoli scarta così e se ne vale la pena.
