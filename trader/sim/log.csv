@@ -2,3 +2,4 @@ data,titolo,azioni,ingresso_usd,stop_usd,target_usd,uscita_usd,motivo,risultato_
 2026-12-04,ZTS,6,81.64,80.33,84.26,81.08,chiusura a fine giornata (15:55),-5.1,494.9
 2026-12-07,SPCX,4,130.65,129.27,133.41,129.27,stop toccato,-7.08,487.82
 2026-12-08,SPCX,4,130.92,129.53,133.7,133.7,target raggiunto,8.23,496.05
+2026-12-09,MSTR,5,69.93,68.46,72.87,68.46,stop toccato,-8.75,487.3
