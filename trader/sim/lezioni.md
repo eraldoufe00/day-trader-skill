@@ -31,18 +31,19 @@ Come funziona:
   verso lo stop, poi è salita oltre il target (fino al 124 % della strada). Prima operazione in guadagno.
 - 2026-12-09 MSTR (Strategy, legata al bitcoin): stop toccato, −8,75 €. È salita fino al 31 % della strada
   verso il target, poi è scesa fino allo stop.
+- 2026-12-10 SARO (StandardAero): chiusa a fine giornata, −5,01 €. È salita fino al 34 % della strada verso
+  il target e scesa fino al 51 % di quella verso lo stop. Mattinata debole: molte azioni dello scan erano già
+  tornate sotto lo stop.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
-- Su 5 operazioni (IONQ, ZTS, SPCX, SPCX, MSTR) il target è stato raggiunto una volta (8/12). Nelle altre quattro
-  la strada fatta verso il target è stata il 20 %, il 33 %, il 35 % e il 31 %. Due sono finite a fine giornata,
-  due allo stop.
-- Ricorre uno schema: sale di circa un terzo verso il target e poi torna indietro (SPCX il 7/12, MSTR il 9/12
-  fino allo stop; ZTS e IONQ a fine giornata). Da verificare alla 10ª operazione se un target più vicino
-  (per esempio 1 volta il rischio) o un'uscita parziale avrebbe fatto meglio, ricalcolando con i dati salvati.
-  L'ipotesi "target a 2 volte il rischio troppo lontano" resta aperta: ancora troppo pochi casi.
-  Da rivalutare alla 10ª operazione.
+- Su 6 operazioni (IONQ, ZTS, SPCX, SPCX, MSTR, SARO) il target è stato raggiunto una volta (8/12).
+  Nelle altre cinque la strada fatta verso il target è stata il 20 %, il 33 %, il 35 %, il 31 % e il 34 %.
+  Tre sono finite a fine giornata, due allo stop.
+- Lo schema si conferma: sale di circa un terzo verso il target e poi torna indietro (5 volte su 6).
+  Alla 10ª operazione ricalcolare con i dati salvati se un target più vicino (per esempio 1 volta il rischio)
+  o un'uscita parziale avrebbe fatto meglio. Ancora pochi casi per concludere.
 - Con un target a 2 volte il rischio basta vincere poco più di una volta su tre per non perdere
-  (commissioni a parte). Finora: 1 su 4.
+  (commissioni a parte). Finora: 1 su 6.
 - Il filtro sulle notizie scarta anche articoli innocui: per esempio ha segnato come "legale" un articolo
   sui dividendi di Coca-Cola, il 7/12 ha scartato NVDA e ANT per articoli su previsioni di mercato,
   il 9/12 ha scartato SPCX per un articolo su Synopsys (un'altra azienda) e ANT per uno su Broadcom.

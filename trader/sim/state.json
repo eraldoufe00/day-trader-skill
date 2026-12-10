@@ -1,16 +1,5 @@
 {
-  "cash_eur": 487.3,
-  "open": {
-    "data": "2026-12-10",
-    "titolo": "SARO",
-    "azioni": 18,
-    "ingresso": 28.65,
-    "stop": 28.19,
-    "target": 29.57,
-    "ora": "2026-12-10T10:29-05:00",
-    "cambio": 1.0805,
-    "perdita_max_eur": 9.66,
-    "guadagno_target_eur": 13.33
-  },
+  "cash_eur": 482.29,
+  "open": null,
   "last_day": "2026-12-10"
 }
