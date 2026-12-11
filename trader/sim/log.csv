@@ -4,3 +4,4 @@ data,titolo,azioni,ingresso_usd,stop_usd,target_usd,uscita_usd,motivo,risultato_
 2026-12-08,SPCX,4,130.92,129.53,133.7,133.7,target raggiunto,8.23,496.05
 2026-12-09,MSTR,5,69.93,68.46,72.87,68.46,stop toccato,-8.75,487.3
 2026-12-10,SARO,18,28.65,28.19,29.57,28.47,chiusura a fine giornata (15:55),-5.01,482.29
+2026-12-11,SPCX,3,140.56,138.09,145.49,142.94,chiusura a fine giornata (15:55),4.63,486.92

@@ -1,16 +1,5 @@
 {
-  "cash_eur": 482.29,
-  "open": {
-    "data": "2026-12-11",
-    "titolo": "SPCX",
-    "azioni": 3,
-    "ingresso": 140.56,
-    "stop": 138.09,
-    "target": 145.49,
-    "ora": "2026-12-11T10:30-05:00",
-    "cambio": 1.0796,
-    "perdita_max_eur": 8.85,
-    "guadagno_target_eur": 11.7
-  },
+  "cash_eur": 486.92,
+  "open": null,
   "last_day": "2026-12-11"
 }

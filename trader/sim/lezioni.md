@@ -34,16 +34,20 @@ Come funziona:
 - 2026-12-10 SARO (StandardAero): chiusa a fine giornata, −5,01 €. È salita fino al 34 % della strada verso
   il target e scesa fino al 51 % di quella verso lo stop. Mattinata debole: molte azioni dello scan erano già
   tornate sotto lo stop.
+- 2026-12-11 SPCX (SpaceX, terza volta): chiusa a fine giornata, +4,63 €. È salita fino al 54 % della strada
+  verso il target e ha chiuso vicino al massimo; è scesa solo fino al 28 % di quella verso lo stop.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
-- Su 6 operazioni (IONQ, ZTS, SPCX, SPCX, MSTR, SARO) il target è stato raggiunto una volta (8/12).
-  Nelle altre cinque la strada fatta verso il target è stata il 20 %, il 33 %, il 35 %, il 31 % e il 34 %.
-  Tre sono finite a fine giornata, due allo stop.
-- Lo schema si conferma: sale di circa un terzo verso il target e poi torna indietro (5 volte su 6).
-  Alla 10ª operazione ricalcolare con i dati salvati se un target più vicino (per esempio 1 volta il rischio)
-  o un'uscita parziale avrebbe fatto meglio. Ancora pochi casi per concludere.
+- Su 7 operazioni (IONQ, ZTS, SPCX, SPCX, MSTR, SARO, SPCX) il target è stato raggiunto una volta (8/12).
+  Nelle altre sei la strada fatta verso il target è stata il 20 %, il 33 %, il 35 %, il 31 %, il 34 % e il 54 %.
+  Quattro sono finite a fine giornata (due in guadagno: IONQ prima delle commissioni, SPCX l'11/12), due allo stop.
+- Lo schema "sale di circa un terzo verso il target e poi torna indietro" si è visto 5 volte su 7; l'11/12 SPCX
+  è arrivata a metà strada e ha tenuto. Alla 10ª operazione ricalcolare con i dati salvati se un target più
+  vicino (per esempio 1 volta il rischio) o un'uscita parziale avrebbe fatto meglio. Ancora pochi casi.
 - Con un target a 2 volte il rischio basta vincere poco più di una volta su tre per non perdere
-  (commissioni a parte). Finora: 1 su 6.
+  (commissioni a parte). Finora in guadagno: 2 su 7 (1 al target, 1 a fine giornata).
+- SPCX è stata scelta 3 volte su 5 nella fase da 500 € (1 stop, 1 target, 1 fine giornata in guadagno):
+  la regola tende a ripescare le azioni più scambiate del momento.
 - Il filtro sulle notizie scarta anche articoli innocui: per esempio ha segnato come "legale" un articolo
   sui dividendi di Coca-Cola, il 7/12 ha scartato NVDA e ANT per articoli su previsioni di mercato,
   il 9/12 ha scartato SPCX per un articolo su Synopsys (un'altra azienda) e ANT per uno su Broadcom.
