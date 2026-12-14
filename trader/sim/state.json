@@ -1,16 +1,5 @@
 {
-  "cash_eur": 486.92,
-  "open": {
-    "data": "2026-12-14",
-    "titolo": "ALAB",
-    "azioni": 1,
-    "ingresso": 197.12,
-    "stop": 190.76,
-    "target": 209.86,
-    "ora": "2026-12-14T10:30-05:00",
-    "cambio": 1.0749,
-    "perdita_max_eur": 7.92,
-    "guadagno_target_eur": 9.84
-  },
+  "cash_eur": 479.0,
+  "open": null,
   "last_day": "2026-12-14"
 }
