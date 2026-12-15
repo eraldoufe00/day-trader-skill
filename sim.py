@@ -204,6 +204,8 @@ def cmd_close():
         o, hi, lo, c = q["open"][i], q["high"][i], q["low"][i], q["close"][i]
         if None in (o, hi, lo, c):
             continue
+        # Yahoo prices are floats (127.08000183): compare in cents, as a real stop order would
+        o, hi, lo, c = (round(x, 2) for x in (o, hi, lo, c))
         last = (b, c)
         top = max(top or hi, hi)
         bottom = min(bottom or lo, lo)

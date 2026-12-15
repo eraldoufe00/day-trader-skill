@@ -38,17 +38,26 @@ Come funziona:
   verso il target e ha chiuso vicino al massimo; è scesa solo fino al 28 % di quella verso lo stop.
 - 2026-12-14 ALAB (Astera Labs): stop toccato, −7,92 €. È salita solo fino al 12 % della strada verso il target,
   poi è scesa allo stop. Stop molto largo (6,36 $), quindi una sola azione.
+- 2026-12-15 ANT (Anthropic): stop toccato, −7,77 €. È scesa quasi subito esattamente al prezzo dello stop
+  (127,08 $), facendo solo l'1 % della strada verso il target. Più tardi è risalita e ha chiuso a 129,98 $:
+  senza stop la perdita sarebbe stata di circa 2,40 €.
+  Correzione: sim.py prima non contava lo stop se il minimo era uguale allo stop al centesimo (i prezzi di
+  Yahoo hanno decimali in più, 127.08000183); ora confronta al centesimo, come farebbe un vero ordine stop.
+  Controllato: nessuna operazione precedente era in questo caso.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
-- Su 8 operazioni (IONQ, ZTS, SPCX, SPCX, MSTR, SARO, SPCX, ALAB) il target è stato raggiunto una volta (8/12).
-  Nelle altre sette la strada fatta verso il target è stata il 20 %, il 33 %, il 35 %, il 31 %, il 34 %, il 54 % e il 12 %.
-  Quattro sono finite a fine giornata (due in guadagno: IONQ prima delle commissioni, SPCX l'11/12), tre allo stop.
-- Lo schema "sale poco verso il target e poi torna indietro" si è visto 6 volte su 8. Alla 10ª operazione
+- Su 9 operazioni (IONQ, ZTS, SPCX, SPCX, MSTR, SARO, SPCX, ALAB, ANT) il target è stato raggiunto una volta (8/12).
+  Nelle altre otto la strada fatta verso il target è stata il 20 %, il 33 %, il 35 %, il 31 %, il 34 %, il 54 %, il 12 %
+  e l'1 %. Quattro sono finite a fine giornata (due in guadagno: IONQ prima delle commissioni, SPCX l'11/12),
+  quattro allo stop.
+- Lo schema "sale poco verso il target e poi torna indietro" si è visto 7 volte su 9. Alla 10ª operazione
   ricalcolare con i dati salvati se un target più vicino (per esempio 1 volta il rischio) o un'uscita
-  parziale avrebbe fatto meglio. Ancora pochi casi.
+  parziale avrebbe fatto meglio.
+- Due volte (MSTR 9/12, ANT 15/12) lo stop è stato toccato e poi il prezzo è risalito: da verificare se lo stop
+  a metà del range dei primi 15 minuti è troppo stretto.
 - Con un target a 2 volte il rischio basta vincere poco più di una volta su tre per non perdere
-  (commissioni a parte). Finora in guadagno: 2 su 8 (1 al target, 1 a fine giornata).
-- SPCX è stata scelta 3 volte su 7 nella fase da 500 € (1 stop, 1 target, 1 fine giornata in guadagno):
+  (commissioni a parte). Finora in guadagno: 2 su 9 (1 al target, 1 a fine giornata).
+- SPCX è stata scelta 3 volte su 8 nella fase da 500 € (1 stop, 1 target, 1 fine giornata in guadagno):
   la regola tende a ripescare le azioni più scambiate del momento.
 - Il filtro sulle notizie scarta anche articoli innocui: per esempio ha segnato come "legale" un articolo
   sui dividendi di Coca-Cola, il 7/12 ha scartato NVDA e ANT per articoli su previsioni di mercato,
