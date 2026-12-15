@@ -1,5 +1,16 @@
 {
   "cash_eur": 479.0,
-  "open": null,
-  "last_day": "2026-12-14"
+  "open": {
+    "data": "2026-12-15",
+    "titolo": "ANT",
+    "azioni": 2,
+    "ingresso": 130.19,
+    "stop": 127.08,
+    "target": 136.4,
+    "ora": "2026-12-15T10:30-05:00",
+    "cambio": 1.0749,
+    "perdita_max_eur": 7.78,
+    "guadagno_target_eur": 9.55
+  },
+  "last_day": "2026-12-15"
 }
