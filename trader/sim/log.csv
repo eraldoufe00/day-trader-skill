@@ -7,3 +7,4 @@ data,titolo,azioni,ingresso_usd,stop_usd,target_usd,uscita_usd,motivo,risultato_
 2026-12-11,SPCX,3,140.56,138.09,145.49,142.94,chiusura a fine giornata (15:55),4.63,486.92
 2026-12-14,ALAB,1,197.12,190.76,209.86,190.76,stop toccato,-7.92,479.0
 2026-12-15,ANT,2,130.19,127.08,136.4,127.08,stop toccato,-7.77,471.23
+2026-12-16,AMGN,1,468.49,461.4,482.66,468.02,chiusura a fine giornata (15:55),-2.44,468.79

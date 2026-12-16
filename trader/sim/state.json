@@ -1,16 +1,5 @@
 {
-  "cash_eur": 471.23,
-  "open": {
-    "data": "2026-12-16",
-    "titolo": "AMGN",
-    "azioni": 1,
-    "ingresso": 468.49,
-    "stop": 461.4,
-    "target": 482.66,
-    "ora": "2026-12-16T10:31-05:00",
-    "cambio": 1.0696,
-    "perdita_max_eur": 8.62,
-    "guadagno_target_eur": 11.25
-  },
+  "cash_eur": 468.79,
+  "open": null,
   "last_day": "2026-12-16"
 }
