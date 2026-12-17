@@ -47,20 +47,48 @@ Come funziona:
 - 2026-12-16 AMGN (Amgen): chiusa a fine giornata, −2,44 €. Giornata piatta: è salita fino al 24 % della strada
   verso il target e scesa fino al 37 % di quella verso lo stop, chiudendo quasi al prezzo d'ingresso.
   Le commissioni (2 €) sono quasi tutta la perdita.
+- 2026-12-17 CRWD (CrowdStrike): chiusa a fine giornata, −0,23 €. Ha chiuso un po' sopra l'ingresso (+1,77 €),
+  ma le commissioni hanno portato il risultato sotto zero.
+
+## Revisione dopo 10 operazioni (fase prova-500, 17/12/2026)
+Risultato reale: 468,56 € su 500, cioè −31,44 € (−6,3 %). In guadagno 2 operazioni su 10.
+Le commissioni (2 € × 10 = 20 €) pesano per circa due terzi della perdita.
+
+Ricalcolo con i prezzi veri da 5 minuti di quei giorni: stesso titolo, stessa ora e stesso prezzo d'ingresso,
+capitale fisso a 480 € e perdita massima di 10 € per operazione (per questo le azioni comprate possono
+differire di poco dal reale).
+| stop | target | totale 10 operazioni | in guadagno |
+|---|---|---|---|
+| metà del range (attuale) | 2 × rischio (attuale) | −32,56 € | 2 |
+| metà del range | 1,5 × rischio | −34,50 € | 2 |
+| metà del range | 1 × rischio | −36,16 € | 2 |
+| minimo del range (più largo) | 2 × rischio | −12,38 € | 2 (2 operazioni saltate) |
+| minimo del range | 1,5 × rischio | −11,55 € | 2 (2 saltate) |
+| minimo del range | 1 × rischio | −14,24 € | 2 (2 saltate) |
+
+Cosa dicono i numeri:
+- Ipotesi "target troppo lontano": SMENTITA. Un target più vicino avrebbe perso di più, perché le uscite in
+  guadagno si accorciano mentre le perdite restano uguali.
+- Stop più largo (al minimo dei primi 15 minuti): avrebbe perso circa un terzo (−12 € invece di −33 €).
+  Due motivi: MSTR e ANT non avrebbero toccato lo stop, e le posizioni sarebbero state più piccole
+  (stop più lontano = meno azioni per restare entro 10 €). Su 10 casi resta un'indicazione, non una prova.
+- In nessuna versione la regola guadagna: finora non mostra un vantaggio, nemmeno senza commissioni.
+- Filtro notizie: non ricalcolabile, perché gli elenchi dello scan non venivano salvati.
+
+Proposte all'utente (in attesa del suo ok, non applicate):
+1. Stop al minimo del range dei primi 15 minuti invece che a metà.
+2. Target invariato a 2 volte il rischio.
+3. Filtro notizie solo sui titoli che nominano davvero l'azienda o il ticker.
+4. Salvare ogni giorno l'elenco dello scan, per poter ricalcolare anche il filtro alla prossima revisione.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
-- Su 10 operazioni (IONQ, ZTS, SPCX, SPCX, MSTR, SARO, SPCX, ALAB, ANT, AMGN) il target è stato raggiunto una volta
-  (8/12). Nelle altre nove la strada fatta verso il target è stata il 20 %, il 33 %, il 35 %, il 31 %, il 34 %, il 54 %,
-  il 12 %, l'1 % e il 24 %. Cinque sono finite a fine giornata (due in guadagno: IONQ prima delle commissioni,
-  SPCX l'11/12), quattro allo stop.
-- Lo schema "sale poco verso il target e poi torna indietro" si è visto 8 volte su 10. Alla 10ª operazione della
-  fase da 500 € ricalcolare con i dati salvati se un target più vicino (per esempio 1 volta il rischio)
-  o un'uscita parziale avrebbe fatto meglio.
+- Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema
+  "sale poco e torna indietro" resta (8 volte su 11 contando IONQ), ma accorciare il target non aiuta.
 - Due volte (MSTR 9/12, ANT 15/12) lo stop è stato toccato e poi il prezzo è risalito: da verificare se lo stop
   a metà del range dei primi 15 minuti è troppo stretto.
 - Con un target a 2 volte il rischio basta vincere poco più di una volta su tre per non perdere
-  (commissioni a parte). Finora in guadagno: 2 su 10 (1 al target, 1 a fine giornata).
-- SPCX è stata scelta 3 volte su 9 nella fase da 500 € (1 stop, 1 target, 1 fine giornata in guadagno):
+  (commissioni a parte). Finora in guadagno: 2 su 11 (1 al target, 1 a fine giornata).
+- SPCX è stata scelta 3 volte su 10 nella fase da 500 € (1 stop, 1 target, 1 fine giornata in guadagno):
   la regola tende a ripescare le azioni più scambiate del momento.
 - Il filtro sulle notizie scarta anche articoli innocui: per esempio ha segnato come "legale" un articolo
   sui dividendi di Coca-Cola, il 7/12 ha scartato NVDA e ANT per articoli su previsioni di mercato,

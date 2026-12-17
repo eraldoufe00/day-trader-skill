@@ -1,16 +1,5 @@
 {
-  "cash_eur": 468.79,
-  "open": {
-    "data": "2026-12-17",
-    "titolo": "CRWD",
-    "azioni": 2,
-    "ingresso": 240.7,
-    "stop": 237.64,
-    "target": 246.82,
-    "ora": "2026-12-17T10:30-05:00",
-    "cambio": 1.0703,
-    "perdita_max_eur": 7.72,
-    "guadagno_target_eur": 9.44
-  },
+  "cash_eur": 468.56,
+  "open": null,
   "last_day": "2026-12-17"
 }
