@@ -81,14 +81,18 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 3. Filtro notizie solo sui titoli che nominano davvero l'azienda o il ticker.
 4. Salvare ogni giorno l'elenco dello scan, per poter ricalcolare anche il filtro alla prossima revisione.
 
+## Dopo la revisione (regola ancora invariata, in attesa dell'ok dell'utente)
+- 2026-12-18 ANT (Anthropic): chiusa a fine giornata, +5,73 €. È arrivata all'87 % della strada verso il target
+  ed è scesa solo al 28 % di quella verso lo stop. Una sola azione, perché lo stop era largo (5,18 $).
+
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
 - Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema
   "sale poco e torna indietro" resta (8 volte su 11 contando IONQ), ma accorciare il target non aiuta.
 - Due volte (MSTR 9/12, ANT 15/12) lo stop è stato toccato e poi il prezzo è risalito: da verificare se lo stop
   a metà del range dei primi 15 minuti è troppo stretto.
 - Con un target a 2 volte il rischio basta vincere poco più di una volta su tre per non perdere
-  (commissioni a parte). Finora in guadagno: 2 su 11 (1 al target, 1 a fine giornata).
-- SPCX è stata scelta 3 volte su 10 nella fase da 500 € (1 stop, 1 target, 1 fine giornata in guadagno):
+  (commissioni a parte). Finora in guadagno: 3 su 12 (1 al target, 2 a fine giornata).
+- SPCX è stata scelta 3 volte su 11 nella fase da 500 € (e ANT 2 volte) (1 stop, 1 target, 1 fine giornata in guadagno):
   la regola tende a ripescare le azioni più scambiate del momento.
 - Il filtro sulle notizie scarta anche articoli innocui: per esempio ha segnato come "legale" un articolo
   sui dividendi di Coca-Cola, il 7/12 ha scartato NVDA e ANT per articoli su previsioni di mercato,
