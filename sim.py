@@ -8,12 +8,16 @@ tra le azioni trovate dallo scan del range d'apertura (scan.py orb):
   1. in ordine di soldi scambiati oggi (le piu' scambiate prima)
   2. ci deve stare almeno 1 azione intera nel capitale (tolti 2 EUR di commissioni)
   3. il prezzo di adesso deve essere sopra lo stop
-     (stop = meta' del range dei primi 15 minuti, target = 2 volte il rischio)
+     (stop = minimo del range dei primi 15 minuti, target = 2 volte il rischio;
+      fino al 18/12/2026 lo stop era a meta' del range)
   4. perdita massima allo stop, commissioni comprese, entro MAX_LOSS_EUR
   5. il guadagno possibile al target, commissioni comprese, deve essere almeno
      pari alla perdita possibile allo stop (altrimenti le commissioni mangiano tutto)
   6. niente titoli con notizie delle ultime 24 ore su conti/risultati,
-     cause legali, rischi (bancarotta, hack...) o sospensioni
+     cause legali, rischi (bancarotta, hack...) o sospensioni, contando solo i
+     titoli di notizia che nominano davvero l'azienda o il ticker (dal 21/12/2026)
+Ogni giorno lo scan usato viene salvato in trader/sim/scan/AAAA-MM-GG.json.gz
+per poterlo ricalcolare alle revisioni.
 
 Uscita, controllata sulle barre da 5 minuti di Yahoo dopo l'ingresso:
   - se il prezzo tocca lo stop: si esce allo stop (o al prezzo d'apertura della
@@ -30,6 +34,8 @@ Commissioni: 1 EUR in entrata + 1 EUR in uscita. Cambio EUR/USD da Yahoo.
 Stato: trader/sim/state.json, storico: trader/sim/log.csv.
 """
 import csv
+import gzip
+import re
 import datetime as dt
 import json
 import math
@@ -46,6 +52,9 @@ MAX_LOSS_EUR = 10.0
 STATE = "trader/sim/state.json"
 LOG = "trader/sim/log.csv"
 DETAILS = "trader/sim/dettagli.jsonl"
+SCANS = "trader/sim/scan"
+UNIVERSE = "trader/universe-tr.txt"
+PHASE = "prova-500-v2"  # stop al minimo del range, filtro notizie sui titoli che nominano l'azienda
 WATCH = "trader/watchlist.json"
 NEWS = ".claude/skills/trader-news/news.py"
 BAD_TAGS = {"earnings", "legal", "risk", "halt"}
@@ -102,7 +111,31 @@ def spark(symbols):
     return out
 
 
-def bad_news(sym):
+def names():
+    out = {}
+    if os.path.exists(UNIVERSE):
+        with open(UNIVERSE, encoding="utf-8") as fh:
+            for ln in fh:
+                if "|" in ln and not ln.startswith("#"):
+                    sym, name = ln.rstrip("\n").split("|", 1)
+                    out[sym] = name
+    return out
+
+
+def name_key(name):
+    """The word a headline would use for the company: 'Anthropic, PBC' -> 'anthropic'."""
+    for word in re.findall(r"[A-Za-z0-9&]+", name or ""):
+        if len(word) >= 3 and word.lower() not in ("the", "inc", "corp", "class", "common"):
+            return word.lower()
+    return None
+
+
+def about(title, sym, key):
+    return bool(re.search(r"\b%s\b" % re.escape(sym), title)) or bool(key and key in title.lower())
+
+
+def bad_news(sym, name=None):
+    key = name_key(name)
     try:
         res = subprocess.run([sys.executable, NEWS, "--tickers", sym, "--no-sec", "--no-moves",
                               "--hours", "24", "--dry-run", "--json"],
@@ -111,6 +144,8 @@ def bad_news(sym):
     except Exception as e:
         return "notizie non lette (%s)" % e
     for it in items:
+        if not about(it.get("title", ""), sym, key):
+            continue  # the company is only mentioned in passing
         hit = BAD_TAGS.intersection(it.get("tags", []))
         if hit:
             return "notizia '%s': %s" % (",".join(sorted(hit)), it.get("title", ""))
@@ -131,7 +166,11 @@ def cmd_open():
     if w.get("mode") != "orb" or not str(w.get("as_of", "")).startswith(today):
         print("Manca lo scan orb di oggi: lancia prima scan.py orb --universe trader/universe-tr.txt.")
         return 1
+    os.makedirs(SCANS, exist_ok=True)
+    with gzip.open(os.path.join(SCANS, today + ".json.gz"), "wt", encoding="utf-8") as fh:
+        json.dump(w, fh)
     rate = fx()
+    nm = names()
     hits = w["hits"]
     info = spark([h["symbol"] for h in hits])
     hits.sort(key=lambda h: -info.get(h["symbol"], (0, 0))[1])
@@ -145,7 +184,7 @@ def cmd_open():
         shares = math.floor(avail_usd / price)
         if shares < 1:
             continue  # too expensive for the capital: not even listed
-        stop = math.floor((h["or_high"] + h["or_low"]) / 2 * 100) / 100
+        stop = math.floor(h["or_low"] * 100) / 100
         if price <= stop:
             skipped.append("%s: gia' sotto lo stop" % sym)
             continue
@@ -164,7 +203,7 @@ def cmd_open():
         if gain < loss:
             skipped.append("%s: guadagno al target (%.2f EUR) sotto la perdita allo stop (%.2f EUR)" % (sym, gain, loss))
             continue
-        why = bad_news(sym)
+        why = bad_news(sym, nm.get(sym))
         if why:
             skipped.append("%s: %s" % (sym, why))
             continue
@@ -172,7 +211,8 @@ def cmd_open():
         st["open"] = {"data": today, "titolo": sym, "azioni": shares, "ingresso": round(price, 2),
                       "stop": stop, "target": target, "ora": dt.datetime.now(NY).isoformat(timespec="minutes"),
                       "cambio": rate, "perdita_max_eur": round(loss, 2),
-                      "guadagno_target_eur": round(shares * 2 * risk / rate - 2 * FEE, 2)}
+                      "guadagno_target_eur": round(shares * 2 * risk / rate - 2 * FEE, 2),
+                      "or_high": h["or_high"], "or_low": h["or_low"], "fase": PHASE}
         st["last_day"] = today
         save(st)
         print(json.dumps({"scelto": st["open"], "scartati": skipped[:10]}, indent=2, ensure_ascii=False))

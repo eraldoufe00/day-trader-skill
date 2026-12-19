@@ -23,6 +23,8 @@
 - Considera 1 € di commissione per ordine (2 € tra entrata e uscita).
 
 ## Prova simulata (500 € finti, nessun soldo vero; perdita massima 10 € a operazione)
+- Dal 21/12/2026 fase "prova-500-v2": stop al minimo del range dei primi 15 minuti e filtro notizie
+  solo sui titoli che nominano l'azienda (vedi `trader/sim/lezioni.md`). Revisione ogni 10 operazioni della fase.
 - Dal 4/12/2026. La prima prova con 100 € è archiviata in `trader/sim/*-prova-100.*`:
   con 100 € le commissioni (2 € a operazione) rendevano impossibile ogni guadagno.
 - `sim.py` applica ogni giorno la stessa regola fissa (descritta in cima al file) e registra

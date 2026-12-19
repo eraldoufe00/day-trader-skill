@@ -14,6 +14,13 @@ Come funziona:
 - 2026-12-04: il guadagno possibile al target, commissioni comprese, deve essere almeno pari
   alla perdita possibile allo stop. Motivo: con 100 € la regola aveva scelto Uber, che avrebbe
   perso soldi anche arrivando al target.
+- 2026-12-19 (vale da lunedì 21/12), approvato dall'utente dopo la revisione delle 10 operazioni:
+  1. stop al minimo del range dei primi 15 minuti (prima: a metà del range);
+  2. target invariato a 2 volte il rischio;
+  3. il filtro notizie conta solo i titoli che nominano l'azienda o il ticker (limite noto: un articolo
+     che cita l'azienda in un elenco, per esempio "Profiling Dell, NetApp...", la fa ancora scartare);
+  4. lo scan di ogni giorno viene salvato in `trader/sim/scan/` per le prossime revisioni.
+  Il capitale prosegue da 474,29 €; le operazioni da qui in poi sono la fase "prova-500-v2".
 - 2026-12-04: capitale da 100 € a 500 € finti, perdita massima 10 € a operazione (2 %).
   Motivo: con 100 € le commissioni (2 € a giro, cioè il 2 %) rendevano impossibile guadagnare.
 
@@ -84,6 +91,9 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 ## Dopo la revisione (regola ancora invariata, in attesa dell'ok dell'utente)
 - 2026-12-18 ANT (Anthropic): chiusa a fine giornata, +5,73 €. È arrivata all'87 % della strada verso il target
   ed è scesa solo al 28 % di quella verso lo stop. Una sola azione, perché lo stop era largo (5,18 $).
+
+## Fase "prova-500-v2" (dal 21/12/2026: stop al minimo del range, filtro notizie corretto)
+- Prossima revisione alla 10ª operazione di questa fase: confrontare con le 10 della fase precedente.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
 - Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema
