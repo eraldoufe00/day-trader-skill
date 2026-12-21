@@ -10,3 +10,4 @@ data,titolo,azioni,ingresso_usd,stop_usd,target_usd,uscita_usd,motivo,risultato_
 2026-12-16,AMGN,1,468.49,461.4,482.66,468.02,chiusura a fine giornata (15:55),-2.44,468.79
 2026-12-17,CRWD,2,240.7,237.64,246.82,241.65,chiusura a fine giornata (15:55),-0.23,468.56
 2026-12-18,ANT,1,143.52,138.34,153.87,151.77,chiusura a fine giornata (15:55),5.73,474.29
+2026-12-21,MSTR,6,59.15,57.72,62.0,57.72,stop toccato,-10.02,464.27

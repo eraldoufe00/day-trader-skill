@@ -94,6 +94,9 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 
 ## Fase "prova-500-v2" (dal 21/12/2026: stop al minimo del range, filtro notizie corretto)
 - Prossima revisione alla 10ª operazione di questa fase: confrontare con le 10 della fase precedente.
+- 2026-12-21 MSTR (Strategy) [1/10]: stop toccato, −10,02 €. È salita fino al 26 % della strada verso il target,
+  poi è scesa sotto il minimo dei primi 15 minuti. Lo stop più largo non è bastato: il prezzo ha rotto anche il minimo.
+  Con lo stop largo la perdita al massimo resta di 10 € (meno azioni), ma quando scatta si perde tutto quel massimo.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
 - Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema
@@ -101,7 +104,7 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 - Due volte (MSTR 9/12, ANT 15/12) lo stop è stato toccato e poi il prezzo è risalito: da verificare se lo stop
   a metà del range dei primi 15 minuti è troppo stretto.
 - Con un target a 2 volte il rischio basta vincere poco più di una volta su tre per non perdere
-  (commissioni a parte). Finora in guadagno: 3 su 12 (1 al target, 2 a fine giornata).
+  (commissioni a parte). Finora in guadagno: 3 su 13 (1 al target, 2 a fine giornata).
 - SPCX è stata scelta 3 volte su 11 nella fase da 500 € (e ANT 2 volte) (1 stop, 1 target, 1 fine giornata in guadagno):
   la regola tende a ripescare le azioni più scambiate del momento.
 - Il filtro sulle notizie scarta anche articoli innocui: per esempio ha segnato come "legale" un articolo
