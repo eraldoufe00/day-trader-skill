@@ -1,5 +1,19 @@
 {
   "cash_eur": 474.29,
-  "open": null,
-  "last_day": "2026-12-18"
+  "open": {
+    "data": "2026-12-21",
+    "titolo": "MSTR",
+    "azioni": 6,
+    "ingresso": 59.15,
+    "stop": 57.72,
+    "target": 62.0,
+    "ora": "2026-12-21T10:30-05:00",
+    "cambio": 1.0707,
+    "perdita_max_eur": 9.99,
+    "guadagno_target_eur": 13.97,
+    "or_high": 59.7,
+    "or_low": 57.72,
+    "fase": "prova-500-v2"
+  },
+  "last_day": "2026-12-21"
 }
