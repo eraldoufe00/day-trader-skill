@@ -105,6 +105,9 @@ Proposte all'utente (in attesa del suo ok, non applicate):
   Con lo stop largo la perdita al massimo resta di 10 € (meno azioni), ma quando scatta si perde tutto quel massimo.
 - Correzione 22/12: lo stop veniva arrotondato un centesimo sotto il minimo per un errore di calcolo con i decimali
   (133,89 → 133,88). Corretto in sim.py e nell'operazione di oggi (NVDA, stop 133,89). Il 21/12 (MSTR) non era coinvolto.
+- 2026-12-22 NVDA (Nvidia) [2/2, ultima della v2]: chiusa a fine giornata, −5,67 €. È salita solo al 6 % della strada
+  verso il target ed è scesa al 93 % di quella verso lo stop. Il mercato (SPY) alle 10:30 era sotto il massimo dei
+  suoi primi 15 minuti: con il filtro mercato (attivo dal 23/12) oggi la regola sarebbe rimasta ferma.
 
 ## Fase "prova-500-v3" (dal 23/12/2026: v2 + filtro mercato)
 - Revisione ogni venerdì sera.
@@ -115,7 +118,7 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 - Due volte (MSTR 9/12, ANT 15/12) lo stop è stato toccato e poi il prezzo è risalito: da verificare se lo stop
   a metà del range dei primi 15 minuti è troppo stretto.
 - Con un target a 2 volte il rischio basta vincere poco più di una volta su tre per non perdere
-  (commissioni a parte). Finora in guadagno: 3 su 13 (1 al target, 2 a fine giornata).
+  (commissioni a parte). Finora in guadagno: 3 su 14 (1 al target, 2 a fine giornata).
 - SPCX è stata scelta 3 volte su 11 nella fase da 500 € (e ANT 2 volte) (1 stop, 1 target, 1 fine giornata in guadagno):
   la regola tende a ripescare le azioni più scambiate del momento.
 - Il filtro sulle notizie scarta anche articoli innocui: per esempio ha segnato come "legale" un articolo
