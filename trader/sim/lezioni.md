@@ -97,6 +97,8 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 - 2026-12-21 MSTR (Strategy) [1/10]: stop toccato, −10,02 €. È salita fino al 26 % della strada verso il target,
   poi è scesa sotto il minimo dei primi 15 minuti. Lo stop più largo non è bastato: il prezzo ha rotto anche il minimo.
   Con lo stop largo la perdita al massimo resta di 10 € (meno azioni), ma quando scatta si perde tutto quel massimo.
+- Correzione 22/12: lo stop veniva arrotondato un centesimo sotto il minimo per un errore di calcolo con i decimali
+  (133,89 → 133,88). Corretto in sim.py e nell'operazione di oggi (NVDA, stop 133,89). Il 21/12 (MSTR) non era coinvolto.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
 - Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema

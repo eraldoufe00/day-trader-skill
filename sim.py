@@ -184,7 +184,7 @@ def cmd_open():
         shares = math.floor(avail_usd / price)
         if shares < 1:
             continue  # too expensive for the capital: not even listed
-        stop = math.floor(h["or_low"] * 100) / 100
+        stop = math.floor(round(h["or_low"] * 100, 6)) / 100  # round first: 133.89*100 = 13388.999...
         if price <= stop:
             skipped.append("%s: gia' sotto lo stop" % sym)
             continue
