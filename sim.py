@@ -16,6 +16,8 @@ tra le azioni trovate dallo scan del range d'apertura (scan.py orb):
   6. niente titoli con notizie delle ultime 24 ore su conti/risultati,
      cause legali, rischi (bancarotta, hack...) o sospensioni, contando solo i
      titoli di notizia che nominano davvero l'azienda o il ticker (dal 21/12/2026)
+  0. (dal 23/12/2026) si opera solo se tutto il mercato sale: l'S&P 500 (SPY)
+     deve essere sopra il massimo dei suoi primi 15 minuti; altrimenti nessuna operazione
 Ogni giorno lo scan usato viene salvato in trader/sim/scan/AAAA-MM-GG.json.gz
 per poterlo ricalcolare alle revisioni.
 
@@ -54,7 +56,8 @@ LOG = "trader/sim/log.csv"
 DETAILS = "trader/sim/dettagli.jsonl"
 SCANS = "trader/sim/scan"
 UNIVERSE = "trader/universe-tr.txt"
-PHASE = "prova-500-v2"  # stop al minimo del range, filtro notizie sui titoli che nominano l'azienda
+PHASE = "prova-500-v3"  # v2 + filtro mercato (SPY sopra il massimo dei suoi primi 15 minuti)
+MARKET = "SPY"
 WATCH = "trader/watchlist.json"
 NEWS = ".claude/skills/trader-news/news.py"
 BAD_TAGS = {"earnings", "legal", "risk", "halt"}
@@ -152,6 +155,18 @@ def bad_news(sym, name=None):
     return None
 
 
+def market_ok():
+    """True when SPY is above the high of its first 15 minutes (9:30-9:45 NY)."""
+    r = get("/v8/finance/chart/%s?range=1d&interval=5m" % MARKET)["chart"]["result"][0]
+    q = r["indicators"]["quote"][0]
+    highs = [q["high"][i] for i, ts in enumerate(r["timestamp"])
+             if q["high"][i] is not None
+             and dt.time(9, 30) <= dt.datetime.fromtimestamp(ts, NY).time() < dt.time(9, 45)]
+    price = r["meta"]["regularMarketPrice"]
+    or_high = round(max(highs), 2)
+    return price > or_high, round(price, 2), or_high
+
+
 def cmd_open():
     st = load()
     today = dt.datetime.now(NY).date().isoformat()
@@ -169,6 +184,14 @@ def cmd_open():
     os.makedirs(SCANS, exist_ok=True)
     with gzip.open(os.path.join(SCANS, today + ".json.gz"), "wt", encoding="utf-8") as fh:
         json.dump(w, fh)
+    ok, spy, spy_high = market_ok()
+    if not ok:
+        st["last_day"] = today
+        save(st)
+        why = "mercato debole: SPY %.2f non sopra il massimo dei primi 15 minuti (%.2f)" % (spy, spy_high)
+        log([today, "-", 0, "", "", "", "", why, 0, round(st["cash_eur"], 2)])
+        print(json.dumps({"scelto": None, "motivo": why}, indent=2, ensure_ascii=False))
+        return 0
     rate = fx()
     nm = names()
     hits = w["hits"]
@@ -212,7 +235,8 @@ def cmd_open():
                       "stop": stop, "target": target, "ora": dt.datetime.now(NY).isoformat(timespec="minutes"),
                       "cambio": rate, "perdita_max_eur": round(loss, 2),
                       "guadagno_target_eur": round(shares * 2 * risk / rate - 2 * FEE, 2),
-                      "or_high": h["or_high"], "or_low": h["or_low"], "fase": PHASE}
+                      "or_high": h["or_high"], "or_low": h["or_low"], "fase": PHASE,
+                      "spy": spy, "spy_max_15min": spy_high}
         st["last_day"] = today
         save(st)
         print(json.dumps({"scelto": st["open"], "scartati": skipped[:10]}, indent=2, ensure_ascii=False))

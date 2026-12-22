@@ -14,6 +14,12 @@ Come funziona:
 - 2026-12-04: il guadagno possibile al target, commissioni comprese, deve essere almeno pari
   alla perdita possibile allo stop. Motivo: con 100 € la regola aveva scelto Uber, che avrebbe
   perso soldi anche arrivando al target.
+- 2026-12-22 (vale dal 23/12), approvato dall'utente: filtro mercato. Si opera solo se l'S&P 500 (SPY) è sopra
+  il massimo dei suoi primi 15 minuti al momento della scelta; altrimenti nessuna operazione quel giorno.
+  Motivo: ricalcolando le 12 operazioni da 500 € (stop largo), solo 3 erano in giorni con il mercato forte:
+  +7,03 € con 2 vinte su 3, contro −22,36 € delle altre 9. Solo 3 casi: da verificare.
+  Nello stesso ricalcolo non hanno aiutato né l'ingresso subito alla rottura (−13,37 € contro −15,33 €)
+  né l'uscita dopo 30 minuti (−13,92 € / −19,14 €). Da ora revisione ogni venerdì (`sim_varianti.py`).
 - 2026-12-19 (vale da lunedì 21/12), approvato dall'utente dopo la revisione delle 10 operazioni:
   1. stop al minimo del range dei primi 15 minuti (prima: a metà del range);
   2. target invariato a 2 volte il rischio;
@@ -99,6 +105,9 @@ Proposte all'utente (in attesa del suo ok, non applicate):
   Con lo stop largo la perdita al massimo resta di 10 € (meno azioni), ma quando scatta si perde tutto quel massimo.
 - Correzione 22/12: lo stop veniva arrotondato un centesimo sotto il minimo per un errore di calcolo con i decimali
   (133,89 → 133,88). Corretto in sim.py e nell'operazione di oggi (NVDA, stop 133,89). Il 21/12 (MSTR) non era coinvolto.
+
+## Fase "prova-500-v3" (dal 23/12/2026: v2 + filtro mercato)
+- Revisione ogni venerdì sera.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
 - Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema

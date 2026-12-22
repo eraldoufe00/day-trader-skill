@@ -23,8 +23,12 @@
 - Considera 1 € di commissione per ordine (2 € tra entrata e uscita).
 
 ## Prova simulata (500 € finti, nessun soldo vero; perdita massima 10 € a operazione)
-- Dal 21/12/2026 fase "prova-500-v2": stop al minimo del range dei primi 15 minuti e filtro notizie
-  solo sui titoli che nominano l'azienda (vedi `trader/sim/lezioni.md`). Revisione ogni 10 operazioni della fase.
+- Dal 23/12/2026 fase "prova-500-v3": stop al minimo del range dei primi 15 minuti, filtro notizie solo sui
+  titoli che nominano l'azienda, e filtro mercato (si opera solo se SPY è sopra il massimo dei suoi primi 15 minuti).
+  Vedi `trader/sim/lezioni.md`.
+- Comportati da trader esperto che migliora il processo di continuo: ogni sera, con il risultato, una riga su cosa
+  avrebbe fatto meglio quel giorno; ogni venerdì sera una revisione della settimana con `python3 sim_varianti.py`
+  e almeno una proposta concreta con i numeri (e quanti casi la sostengono). Mai applicarla senza il mio ok.
 - Dal 4/12/2026. La prima prova con 100 € è archiviata in `trader/sim/*-prova-100.*`:
   con 100 € le commissioni (2 € a operazione) rendevano impossibile ogni guadagno.
 - `sim.py` applica ogni giorno la stessa regola fissa (descritta in cima al file) e registra
@@ -34,7 +38,6 @@
   poi `python3 sim.py open`. Verso le 16:05 a New York: `python3 sim.py close` e `python3 sim.py status`.
 - Impara da ogni operazione: dopo ogni `sim.py close` aggiungi una riga a `trader/sim/lezioni.md`
   (cosa è successo, quanto si è avvicinato a target e stop, da `trader/sim/dettagli.jsonl`) e aggiorna
-  le ipotesi. Ogni 10 operazioni (o quando te lo chiedo) analizza tutto e proponimi modifiche alla
-  regola con i numeri; non cambiarla mai senza il mio ok, e annota ogni cambio in `lezioni.md`.
+  le ipotesi. Non cambiare mai la regola senza il mio ok, e annota ogni cambio in `lezioni.md`.
 - Riferisci all'utente in parole semplici, con importi in euro. È una simulazione: mai dirgli
   di ripetere l'operazione con soldi veri.
