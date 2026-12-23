@@ -111,6 +111,9 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 
 ## Fase "prova-500-v3" (dal 23/12/2026: v2 + filtro mercato)
 - Revisione ogni venerdì sera.
+- 2026-12-23: nessuna operazione, filtro mercato (SPY 729,33 sotto il massimo dei primi 15 minuti, 731,57).
+  Senza filtro la regola avrebbe preso 1 azione SPCX a 157,77 $ e chiuso a fine giornata a 156,04 $: circa −3,60 €
+  (stima con `sim_senza_filtro.py`). Il filtro ha fatto risparmiare circa 3,60 €.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
 - Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema
