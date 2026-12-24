@@ -114,6 +114,11 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 - 2026-12-23: nessuna operazione, filtro mercato (SPY 729,33 sotto il massimo dei primi 15 minuti, 731,57).
   Senza filtro la regola avrebbe preso 1 azione SPCX a 157,77 $ e chiuso a fine giornata a 156,04 $: circa −3,60 €
   (stima con `sim_senza_filtro.py`). Il filtro ha fatto risparmiare circa 3,60 €.
+- 2026-12-24 NVDA (Nvidia) [1ª operazione v3]: giornata corta (chiusura alle 13:00 NY), venduta all'ultima barra
+  a 142,00 $, −3,74 €. È salita al 17 % della strada verso il target, scesa al 56 % di quella verso lo stop.
+  Il mercato era appena sopra il suo massimo dei primi 15 minuti (+0,1 %): filtro superato di pochissimo.
+  Ipotesi da verificare: evitare le mezze giornate (vigilie, poco tempo e pochi scambi) e chiedere al mercato
+  un margine minimo sopra il massimo, per esempio +0,2 %.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
 - Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema
@@ -121,7 +126,7 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 - Due volte (MSTR 9/12, ANT 15/12) lo stop è stato toccato e poi il prezzo è risalito: da verificare se lo stop
   a metà del range dei primi 15 minuti è troppo stretto.
 - Con un target a 2 volte il rischio basta vincere poco più di una volta su tre per non perdere
-  (commissioni a parte). Finora in guadagno: 3 su 14 (1 al target, 2 a fine giornata).
+  (commissioni a parte). Finora in guadagno: 3 su 15 (1 al target, 2 a fine giornata).
 - SPCX è stata scelta 3 volte su 11 nella fase da 500 € (e ANT 2 volte) (1 stop, 1 target, 1 fine giornata in guadagno):
   la regola tende a ripescare le azioni più scambiate del momento.
 - Il filtro sulle notizie scarta anche articoli innocui: per esempio ha segnato come "legale" un articolo

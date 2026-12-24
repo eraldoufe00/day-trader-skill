@@ -1,21 +1,5 @@
 {
-  "cash_eur": 458.6,
-  "open": {
-    "data": "2026-12-24",
-    "titolo": "NVDA",
-    "azioni": 3,
-    "ingresso": 142.62,
-    "stop": 139.88,
-    "target": 148.1,
-    "ora": "2026-12-24T10:29-05:00",
-    "cambio": 1.0712,
-    "perdita_max_eur": 9.67,
-    "guadagno_target_eur": 13.35,
-    "or_high": 142.36,
-    "or_low": 139.88,
-    "fase": "prova-500-v3",
-    "spy": 739.82,
-    "spy_max_15min": 739.06
-  },
+  "cash_eur": 454.86,
+  "open": null,
   "last_day": "2026-12-24"
 }
