@@ -120,6 +120,18 @@ Proposte all'utente (in attesa del suo ok, non applicate):
   Ipotesi da verificare: evitare le mezze giornate (vigilie, poco tempo e pochi scambi) e chiedere al mercato
   un margine minimo sopra il massimo, per esempio +0,2 %.
 
+## Revisione settimanale 21–25/12/2026 (venerdì 25, Borsa chiusa per Natale)
+- Settimana: 3 operazioni (MSTR −10,02, NVDA −5,67 con le regole v2; NVDA −3,74 con il filtro), 1 giorno fermo
+  per il filtro (stima: −3,60 € evitati), 1 festivo. Totale −19,43 €. Capitale 454,86 € su 500.
+- `sim_varianti.py` su 14 operazioni, stop largo: nei 4 giorni con il mercato forte +3,29 € (2 vinte su 4),
+  negli altri 10 −28,03 €. Il filtro mercato regge, ma su 4 casi. MSTR 21/12 e NVDA 22/12 col filtro sarebbero state evitate.
+- Margine minimo sul mercato (+0,2 % sopra il massimo dei primi 15 minuti di SPY): nei 4 giorni il margine era
+  +0,08 % (SPCX 11/12, +2,41 €), +0,42 % (CRWD, −1,11 €), +0,33 % (ANT 18/12, +5,73 €), +0,10 % (NVDA 24/12, −3,74 €).
+  Col margine: +4,62 € invece di +3,29 €, cambiando solo 2 casi (una vinta persa, una persa evitata). Prove troppo
+  deboli: NON proposto, da riguardare quando i casi saranno almeno 10.
+- Proposto all'utente: niente operazioni nelle mezze giornate (vigilie con chiusura alle 13:00 NY). Un solo caso
+  (NVDA 24/12, −3,74 €), ma è una prassi comune: poco tempo e pochi scambi. In attesa del suo ok.
+
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
 - Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema
   "sale poco e torna indietro" resta (8 volte su 11 contando IONQ), ma accorciare il target non aiuta.
