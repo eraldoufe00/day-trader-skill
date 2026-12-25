@@ -14,6 +14,8 @@ Come funziona:
 - 2026-12-04: il guadagno possibile al target, commissioni comprese, deve essere almeno pari
   alla perdita possibile allo stop. Motivo: con 100 € la regola aveva scelto Uber, che avrebbe
   perso soldi anche arrivando al target.
+- 2026-12-25 (vale dal 28/12), approvato dall'utente: niente operazioni nelle mezze giornate di Borsa (chiusura
+  alle 13:00 NY), prese dal calendario dello scanner. Motivo: poco tempo e pochi scambi (1 caso: NVDA 24/12, −3,74 €).
 - 2026-12-22 (vale dal 23/12), approvato dall'utente: filtro mercato. Si opera solo se l'S&P 500 (SPY) è sopra
   il massimo dei suoi primi 15 minuti al momento della scelta; altrimenti nessuna operazione quel giorno.
   Motivo: ricalcolando le 12 operazioni da 500 € (stop largo), solo 3 erano in giorni con il mercato forte:
@@ -130,7 +132,7 @@ Proposte all'utente (in attesa del suo ok, non applicate):
   Col margine: +4,62 € invece di +3,29 €, cambiando solo 2 casi (una vinta persa, una persa evitata). Prove troppo
   deboli: NON proposto, da riguardare quando i casi saranno almeno 10.
 - Proposto all'utente: niente operazioni nelle mezze giornate (vigilie con chiusura alle 13:00 NY). Un solo caso
-  (NVDA 24/12, −3,74 €), ma è una prassi comune: poco tempo e pochi scambi. In attesa del suo ok.
+  (NVDA 24/12, −3,74 €), ma è una prassi comune: poco tempo e pochi scambi. Approvato il 25/12.
 
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
 - Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema

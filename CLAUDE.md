@@ -25,6 +25,7 @@
 ## Prova simulata (500 € finti, nessun soldo vero; perdita massima 10 € a operazione)
 - Dal 23/12/2026 fase "prova-500-v3": stop al minimo del range dei primi 15 minuti, filtro notizie solo sui
   titoli che nominano l'azienda, e filtro mercato (si opera solo se SPY è sopra il massimo dei suoi primi 15 minuti).
+  Dal 28/12/2026 niente operazioni nelle mezze giornate di Borsa (chiusura alle 13:00 NY).
   Vedi `trader/sim/lezioni.md`.
 - Comportati da trader esperto che migliora il processo di continuo: ogni sera, con il risultato, una riga su cosa
   avrebbe fatto meglio quel giorno; ogni venerdì sera una revisione della settimana con `python3 sim_varianti.py`

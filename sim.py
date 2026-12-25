@@ -18,6 +18,8 @@ tra le azioni trovate dallo scan del range d'apertura (scan.py orb):
      titoli di notizia che nominano davvero l'azienda o il ticker (dal 21/12/2026)
   0. (dal 23/12/2026) si opera solo se tutto il mercato sale: l'S&P 500 (SPY)
      deve essere sopra il massimo dei suoi primi 15 minuti; altrimenti nessuna operazione
+  0b. (dal 28/12/2026) niente operazioni nelle mezze giornate di Borsa (chiusura alle 13:00 NY),
+     prese dal calendario dello scanner (NYSE_EARLY_CLOSE in scan.py)
 Ogni giorno lo scan usato viene salvato in trader/sim/scan/AAAA-MM-GG.json.gz
 per poterlo ricalcolare alle revisioni.
 
@@ -58,6 +60,16 @@ SCANS = "trader/sim/scan"
 UNIVERSE = "trader/universe-tr.txt"
 PHASE = "prova-500-v3"  # v2 + filtro mercato (SPY sopra il massimo dei suoi primi 15 minuti)
 MARKET = "SPY"
+SCANNER = ".claude/skills/trader-scanner/scan.py"
+
+
+def early_closes():
+    """The NYSE 1:00 p.m. early-close days, from the scanner's own calendar."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("scan", SCANNER)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.NYSE_EARLY_CLOSE
 WATCH = "trader/watchlist.json"
 NEWS = ".claude/skills/trader-news/news.py"
 BAD_TAGS = {"earnings", "legal", "risk", "halt"}
@@ -184,6 +196,14 @@ def cmd_open():
     os.makedirs(SCANS, exist_ok=True)
     with gzip.open(os.path.join(SCANS, today + ".json.gz"), "wt", encoding="utf-8") as fh:
         json.dump(w, fh)
+    half = early_closes().get(today)
+    if half:
+        st["last_day"] = today
+        save(st)
+        why = "mezza giornata di Borsa (%s, chiusura alle 13:00 NY)" % half
+        log([today, "-", 0, "", "", "", "", why, 0, round(st["cash_eur"], 2)])
+        print(json.dumps({"scelto": None, "motivo": why}, indent=2, ensure_ascii=False))
+        return 0
     ok, spy, spy_high = market_ok()
     if not ok:
         st["last_day"] = today
