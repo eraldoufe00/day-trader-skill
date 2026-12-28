@@ -122,6 +122,10 @@ Proposte all'utente (in attesa del suo ok, non applicate):
   Ipotesi da verificare: evitare le mezze giornate (vigilie, poco tempo e pochi scambi) e chiedere al mercato
   un margine minimo sopra il massimo, per esempio +0,2 %.
 
+- 2026-12-28: nessuna operazione, filtro mercato (SPY 737,16 appena sotto il massimo dei primi 15 minuti, 737,34: −0,02 %).
+  Senza filtro la regola avrebbe preso 3 NVDA a 139,82 $, chiuse a fine giornata a 141,62 $: circa +3,05 € (stima).
+  Il filtro questa volta ha fatto perdere un guadagno. Conto dei giorni fermati: 23/12 −3,60 € evitati, 28/12 +3,05 € persi.
+
 ## Revisione settimanale 21–25/12/2026 (venerdì 25, Borsa chiusa per Natale)
 - Settimana: 3 operazioni (MSTR −10,02, NVDA −5,67 con le regole v2; NVDA −3,74 con il filtro), 1 giorno fermo
   per il filtro (stima: −3,60 € evitati), 1 festivo. Totale −19,43 €. Capitale 454,86 € su 500.
