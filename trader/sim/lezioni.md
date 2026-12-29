@@ -125,6 +125,9 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 - 2026-12-28: nessuna operazione, filtro mercato (SPY 737,16 appena sotto il massimo dei primi 15 minuti, 737,34: −0,02 %).
   Senza filtro la regola avrebbe preso 3 NVDA a 139,82 $, chiuse a fine giornata a 141,62 $: circa +3,05 € (stima).
   Il filtro questa volta ha fatto perdere un guadagno. Conto dei giorni fermati: 23/12 −3,60 € evitati, 28/12 +3,05 € persi.
+- 2026-12-29: nessuna operazione, filtro mercato (SPY 737,40 sotto 738,67, −0,17 %). Senza filtro: 1 SPCX a 157,27 $,
+  chiusa a fine giornata a 154,52 $, circa −4,57 € (stima). Conto dei giorni fermati finora: 3 giorni,
+  −3,60 −4,57 evitati e +3,05 persi = circa 5,10 € risparmiati.
 
 ## Revisione settimanale 21–25/12/2026 (venerdì 25, Borsa chiusa per Natale)
 - Settimana: 3 operazioni (MSTR −10,02, NVDA −5,67 con le regole v2; NVDA −3,74 con il filtro), 1 giorno fermo
