@@ -128,6 +128,9 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 - 2026-12-29: nessuna operazione, filtro mercato (SPY 737,40 sotto 738,67, −0,17 %). Senza filtro: 1 SPCX a 157,27 $,
   chiusa a fine giornata a 154,52 $, circa −4,57 € (stima). Conto dei giorni fermati finora: 3 giorni,
   −3,60 −4,57 evitati e +3,05 persi = circa 5,10 € risparmiati.
+- 2026-12-30: nessuna operazione, filtro mercato (SPY 735,21 sotto 736,87, −0,23 %). Senza filtro: 1 MSFT a 465,64 $,
+  uscita allo stop a 459,64 $, circa −7,60 € (stima). Conto dei giorni fermati: 4 giorni, 3 perdite evitate
+  (3,60 + 4,57 + 7,61) e 1 guadagno perso (3,05) = circa 12,70 € risparmiati.
 
 ## Revisione settimanale 21–25/12/2026 (venerdì 25, Borsa chiusa per Natale)
 - Settimana: 3 operazioni (MSTR −10,02, NVDA −5,67 con le regole v2; NVDA −3,74 con il filtro), 1 giorno fermo
