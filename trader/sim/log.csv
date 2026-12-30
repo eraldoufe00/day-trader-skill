@@ -16,3 +16,4 @@ data,titolo,azioni,ingresso_usd,stop_usd,target_usd,uscita_usd,motivo,risultato_
 2026-12-24,NVDA,3,142.62,139.88,148.1,142.0,ultima barra disponibile,-3.74,454.86
 2026-12-28,-,0,,,,,mercato debole: SPY 737.16 non sopra il massimo dei primi 15 minuti (737.34),0,454.86
 2026-12-29,-,0,,,,,mercato debole: SPY 737.40 non sopra il massimo dei primi 15 minuti (738.67),0,454.86
+2026-12-30,-,0,,,,,mercato debole: SPY 735.21 non sopra il massimo dei primi 15 minuti (736.87),0,454.86
