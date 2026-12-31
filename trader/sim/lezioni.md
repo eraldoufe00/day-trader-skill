@@ -131,6 +131,11 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 - 2026-12-30: nessuna operazione, filtro mercato (SPY 735,21 sotto 736,87, −0,23 %). Senza filtro: 1 MSFT a 465,64 $,
   uscita allo stop a 459,64 $, circa −7,60 € (stima). Conto dei giorni fermati: 4 giorni, 3 perdite evitate
   (3,60 + 4,57 + 7,61) e 1 guadagno perso (3,05) = circa 12,70 € risparmiati.
+- 2026-12-31: nessuna operazione, filtro mercato (SPY 725,35 sotto 729,15, −0,52 %). Senza filtro: 2 DDOG a 207,46 $,
+  uscita allo stop a 203,41 $, circa −9,57 € (stima). Conto dei giorni fermati: 5 giorni, 4 perdite evitate
+  (3,60 + 4,57 + 7,61 + 9,57) e 1 guadagno perso (3,05) = circa 22,30 € risparmiati.
+  Nota: l'aggiornamento dell'elenco titoli del 31/12 non è riuscito (risposta non valida da Nasdaq Trader);
+  usato quello del 24/12.
 
 ## Revisione settimanale 21–25/12/2026 (venerdì 25, Borsa chiusa per Natale)
 - Settimana: 3 operazioni (MSTR −10,02, NVDA −5,67 con le regole v2; NVDA −3,74 con il filtro), 1 giorno fermo
