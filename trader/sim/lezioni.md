@@ -149,6 +149,22 @@ Proposte all'utente (in attesa del suo ok, non applicate):
 - Proposto all'utente: niente operazioni nelle mezze giornate (vigilie con chiusura alle 13:00 NY). Un solo caso
   (NVDA 24/12, −3,74 €), ma è una prassi comune: poco tempo e pochi scambi. Approvato il 25/12.
 
+- 2027-01-01: Borsa chiusa (Capodanno), nessuna operazione. Elenco titoli aggiornato con successo.
+
+## Revisione settimanale 28–31/12/2026 (venerdì 1/1, Borsa chiusa per Capodanno)
+- Settimana: 0 operazioni. 4 giorni fermati dal filtro mercato (SPY sotto il massimo dei primi 15 minuti
+  da −0,02 % a −0,52 %), 1 festivo. Capitale fermo a 454,86 € su 500.
+- Stime senza filtro (`sim_senza_filtro.py`) in 5 giorni fermati finora: 4 perdite evitate (3,60 + 4,57 + 7,61 + 9,57)
+  e 1 guadagno perso (3,05) = circa 22,30 € risparmiati. Insieme alle 14 operazioni vere (mercato forte: 4 casi, +3,29 €;
+  mercato debole: 10 casi, −28,03 €) il filtro è sostenuto da 19 casi su 19 nel verso giusto come media, ma i casi
+  col mercato forte sono ancora solo 4.
+- `sim_varianti.py`: uscire dopo 30 minuti invece che a fine giornata nei 4 giorni col mercato forte darebbe −5,78 €
+  invece di +3,29 €: NON proposto. Entrare subito alla rottura nei giorni col mercato forte: −1,55 € su 3 casi: NON proposto.
+- Margine +0,2 % su SPY: i giorni fermati erano tutti sotto il massimo, quindi non aggiunge casi. Resta a 4, non proposto.
+- Proposto all'utente (processo, non regola): nei giorni fermati dal filtro, `sim.py close` registri da solo
+  l'"operazione ombra" (cosa avrebbe fatto la regola senza filtro) in un file a parte, `trader/sim/ombra.csv`,
+  così il valore del filtro si misura ogni giorno con lo stesso metodo e non a mano. Nessun effetto sul capitale.
+
 ## Cose da tenere d'occhio (ipotesi, non ancora conclusioni)
 - Dopo la revisione del 17/12: il target a 2 volte il rischio non è il problema (vedi sopra). Lo schema
   "sale poco e torna indietro" resta (8 volte su 11 contando IONQ), ma accorciare il target non aiuta.
